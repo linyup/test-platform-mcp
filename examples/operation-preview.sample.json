@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation_id": "op-synthetic-001",
+  "tool": "case.update",
+  "actor": "reviewer-synthetic",
+  "arguments_digest": "sha256:synthetic-arguments",
+  "summary": "Update one synthetic case priority",
+  "confirmation": {
+    "required": true,
+    "expires_in_seconds": 900,
+    "bound_to": [
+      "operation_id",
+      "tool",
+      "arguments",
+      "actor"
+    ],
+    "one_time_use": true
+  },
+  "preview": {
+    "before": {
+      "priority": "P2"
+    },
+    "after": {
+      "priority": "P1"
+    }
+  },
+  "rollback": {
+    "strategy": "inverse_patch",
+    "artifact_ref": "artifacts/op-synthetic-001/inverse.json"
+  },
+  "status": "previewed"
+}

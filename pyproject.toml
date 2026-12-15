@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "test-platform-mcp"
+version = "0.1.0"
+description = "Clean-room confirmation, rollback, and audit gate for test-platform MCP tools"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "linyup"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
